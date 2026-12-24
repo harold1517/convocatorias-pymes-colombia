@@ -1,0 +1,142 @@
+{
+  "actualizado": "2026-12-24",
+  "convocatorias": [
+    {
+      "id": "innpulsa-estandares-calidad-2026",
+      "nombre": "Convocatoria Nacional: Estándares de Calidad (ISO 9001, ISO 14001, ISO 45001, ISO/IEC 17025, ISO 17034)",
+      "entidad": "iNNpulsa Colombia",
+      "tipo": "Asistencia técnica",
+      "sectores": [
+        "Manufactura",
+        "Sectores de reindustrialización"
+      ],
+      "region": "Nacional",
+      "dirigido_a": "Mipymes de los 32 departamentos en los sectores de la Política de Reindustrialización (19 sectores de los términos de referencia).",
+      "beneficio": "Unas 50 horas de asistencia técnica (25 presenciales y 25 virtuales), diagnóstico inicial y final y plan de trabajo para fortalecer el sistema de gestión. No entrega dinero ni paga la certificación.",
+      "fecha_apertura": "2026-12-16",
+      "fecha_cierre": "2027-01-22",
+      "hora_cierre": "23:59",
+      "estado_manual": null,
+      "enlace_oficial": "https://convocatorias.innpulsacolombia.com/convocatoria/convocatoria-nacional-estandares-de-calidad-isoiec-17025-iso-17034-iso-45001-iso-icx82q",
+      "verificado": "2026-12-24",
+      "estado": "Abierta"
+    },
+    {
+      "id": "innpulsa-iso-22000-2026",
+      "nombre": "Convocatoria Nacional | ISO 22000:2018",
+      "entidad": "iNNpulsa Colombia",
+      "tipo": "Asistencia técnica",
+      "sectores": [
+        "Alimentos",
+        "Empaques e insumos para alimentos"
+      ],
+      "region": "Nacional",
+      "dirigido_a": "Mipymes de la cadena alimentaria: producción primaria, fabricación de alimentos y piensos, transporte, almacenamiento, comercialización, servicios de alimentación y proveedores de empaques, insumos o equipos.",
+      "beneficio": "Unas 50 horas de asistencia técnica para el sistema de gestión de inocuidad ISO 22000, con diagnóstico y plan de trabajo. No entrega dinero ni paga la certificación.",
+      "fecha_apertura": "2026-12-16",
+      "fecha_cierre": "2027-01-22",
+      "hora_cierre": "23:59",
+      "estado_manual": null,
+      "enlace_oficial": "https://convocatorias.innpulsacolombia.com/convocatoria/convocatoria-nacional-iso-220002018-d56yhg",
+      "verificado": "2026-12-24",
+      "estado": "Abierta"
+    },
+    {
+      "id": "innpulsa-ruta-milagro-mercado-libre",
+      "nombre": "Ruta Milagro: fortalecimiento del comercio electrónico con Mercado Libre",
+      "entidad": "iNNpulsa Colombia",
+      "tipo": "Servicios gratuitos",
+      "sectores": [
+        "Comercio",
+        "Todos los sectores con productos"
+      ],
+      "region": "Nacional",
+      "dirigido_a": "Emprendimientos y mipymes que producen o venden productos y quieren vender en línea, nuevos o antiguos vendedores de Mercado Libre. Hasta 12.000 cupos.",
+      "beneficio": "Cero comisión por venta durante tres meses, tienda propia en Mercado Libre, formación en comercio electrónico, acompañamiento y prueba gratuita de Envíos Full (sujeto a términos de Mercado Libre).",
+      "fecha_apertura": "2026-11-20",
+      "fecha_cierre": "2027-01-31",
+      "hora_cierre": "23:59",
+      "estado_manual": null,
+      "enlace_oficial": "https://convocatorias.innpulsacolombia.com/convocatoria/ruta-milagro-fortalecimiento-del-comercio-electronico-con-mercado-libre-nacional-x09zrw",
+      "verificado": "2026-12-24",
+      "estado": "Abierta"
+    },
+    {
+      "id": "innpulsa-gs1-logistica",
+      "nombre": "Servicios complementarios logísticos, de colaboración y códigos de barras (GS1)",
+      "entidad": "iNNpulsa Colombia, MinCIT y LOGYCA",
+      "tipo": "Servicios gratuitos",
+      "sectores": [
+        "Todos los sectores"
+      ],
+      "region": "Nacional",
+      "dirigido_a": "Micro, pequeñas y medianas empresas legalmente constituidas y unidades productivas de todos los sectores.",
+      "beneficio": "Códigos de barras GS1, acceso a la plataforma LOGYCA/COLABORA, una asesoría logística virtual, tarjeta digital con QR, autodiagnósticos y herramientas en Excel para inventarios y pedidos.",
+      "fecha_apertura": "2026-03-18",
+      "fecha_cierre": "2027-10-31",
+      "hora_cierre": null,
+      "estado_manual": null,
+      "enlace_oficial": "https://convocatorias.innpulsacolombia.com/convocatoria/69bb119298e5068a5213f26c",
+      "verificado": "2026-12-24",
+      "estado": "Abierta"
+    },
+    {
+      "id": "minciencias-56-emergencia-sgr",
+      "nombre": "Convocatoria 56 de emergencia para la recuperación y generación de capacidades transformadoras (SGR)",
+      "entidad": "Minciencias",
+      "tipo": "Financiación de proyectos",
+      "sectores": [
+        "Ciencia, tecnología e innovación"
+      ],
+      "region": "16 departamentos afectados (incluye Valle del Cauca, Antioquia, Caldas, Cauca, Nariño y otros)",
+      "dirigido_a": "Alianzas de una institución de educación superior, una entidad territorial afectada y un actor del sector productivo, del SNCTI o de la sociedad civil. Las empresas participan dentro de la alianza.",
+      "beneficio": "Recursos del Sistema General de Regalías para proyectos de CTeI. Bolsa total de 700.000 millones de pesos.",
+      "fecha_apertura": "2026-10-08",
+      "fecha_cierre": "2026-11-03",
+      "hora_cierre": "16:00",
+      "estado_manual": null,
+      "enlace_oficial": "https://minciencias.gov.co/convocatorias/convocatoria-emergencia-para-la-recuperacion-y-generacion-capacidades-transformadoras",
+      "verificado": "2026-12-24",
+      "estado": "Cerrada"
+    },
+    {
+      "id": "minciencias-976-colombia-inteligente",
+      "nombre": "Convocatoria 976 Colombia Inteligente 2026 (inteligencia artificial y tecnologías cuánticas)",
+      "entidad": "Minciencias",
+      "tipo": "Financiación de proyectos",
+      "sectores": [
+        "Tecnología",
+        "Inteligencia artificial"
+      ],
+      "region": "Nacional (por regiones)",
+      "dirigido_a": "Alianzas de una institución de educación superior (ejecutora), una empresa nacional y al menos una organización local o regional de la misma región.",
+      "beneficio": "Financiación de proyectos de I+D+i en IA y tecnologías cuánticas. Bolsa total de 24.000 millones de pesos.",
+      "fecha_apertura": "2026-03-13",
+      "fecha_cierre": "2026-04-13",
+      "hora_cierre": "16:00",
+      "estado_manual": null,
+      "enlace_oficial": "https://minciencias.gov.co/convocatorias/convocatoria-colombia-inteligente-2026",
+      "verificado": "2026-12-24",
+      "estado": "Cerrada"
+    },
+    {
+      "id": "minciencias-970-beneficios-tributarios-2025",
+      "nombre": "Convocatoria 970: listado de proyectos de I+D+i que aplican a beneficios tributarios por inversión año 2025",
+      "entidad": "Minciencias",
+      "tipo": "Beneficio tributario",
+      "sectores": [
+        "Todos los sectores"
+      ],
+      "region": "Nacional",
+      "dirigido_a": "Empresas de todos los tamaños con registro mercantil vigente, contribuyentes de renta, con proyectos de I+D+i avalados por un actor reconocido por Minciencias.",
+      "beneficio": "Acceso a los beneficios de los artículos 256 y 256-1 del Estatuto Tributario por inversiones en CTeI. Minciencias suele abrir una convocatoria similar cada año.",
+      "fecha_apertura": "2025-08-08",
+      "fecha_cierre": "2025-09-19",
+      "hora_cierre": "16:00",
+      "estado_manual": null,
+      "enlace_oficial": "https://minciencias.gov.co/convocatorias/convocatoria-970-para-la-conformacion-un-listado-proyectos-idi-que-aplican-beneficios",
+      "verificado": "2026-12-24",
+      "estado": "Cerrada"
+    }
+  ]
+}

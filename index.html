@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Convocatorias para pymes de Colombia</title>
+  <meta name="description" content="Buscador abierto y gratuito de convocatorias, beneficios y programas públicos para micro, pequeñas y medianas empresas de Colombia.">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <h1>Convocatorias para pymes de Colombia</h1>
+      <p>Programas, beneficios y fondos públicos para micro, pequeñas y medianas empresas, con el enlace oficial de cada uno. Gratis y abierto.</p>
+      <p class="meta" id="actualizado"></p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="filtros" aria-label="Filtros">
+      <label class="campo campo-busqueda">
+        <span>Buscar</span>
+        <input id="f-texto" type="search" placeholder="ISO 9001, alimentos, crédito…">
+      </label>
+      <label class="campo"><span>Estado</span>
+        <select id="f-estado">
+          <option value="">Todos</option>
+          <option value="Abierta">Abierta</option>
+          <option value="Por cerrar">Por cerrar</option>
+          <option value="Próxima">Próxima</option>
+          <option value="Cerrada">Cerrada</option>
+        </select>
+      </label>
+      <label class="campo"><span>Tipo</span><select id="f-tipo"><option value="">Todos</option></select></label>
+      <label class="campo"><span>Entidad</span><select id="f-entidad"><option value="">Todas</option></select></label>
+      <label class="campo"><span>Sector</span><select id="f-sector"><option value="">Todos</option></select></label>
+      <label class="campo"><span>Región</span><select id="f-region"><option value="">Todas</option></select></label>
+      <label class="campo check"><input id="f-solo-abiertas" type="checkbox"> <span>Ocultar cerradas</span></label>
+    </section>
+
+    <p class="resumen" id="resumen" aria-live="polite"></p>
+    <section id="lista" class="lista"></section>
+
+    <section class="ayuda">
+      <h2>¿Quieres ayuda con tu postulación?</h2>
+      <p>Si tu empresa quiere postularse y necesita apoyo para preparar los documentos, escribe a: <strong>[TU CONTACTO AQUÍ]</strong></p>
+      <p class="aviso">Este buscador es un proyecto independiente. No pertenece a ninguna entidad pública. Revisa siempre los términos en el enlace oficial antes de postularte: las fechas y condiciones pueden cambiar.</p>
+    </section>
+  </main>
+
+  <footer class="wrap pie">
+    <p>Código abierto con licencia MIT. Datos con licencia CC BY 4.0. <a href="https://github.com/harold1517/convocatorias-pymes-colombia">Ver el proyecto y contribuir en GitHub</a>.</p>
+  </footer>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>
