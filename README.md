@@ -15,7 +15,7 @@ Cada convocatoria tiene su enlace a la página oficial de la entidad y la fecha 
 
 ## ¿Necesitas ayuda para postularte?
 
-Si tu empresa quiere postularse y necesita apoyo para preparar la documentación, escribe a: **[TU CONTACTO AQUÍ]**
+Si tu empresa quiere postularse y necesita apoyo para preparar la documentación, escribe a: **harold1517@gmail.com**
 
 ## Cómo funciona
 
