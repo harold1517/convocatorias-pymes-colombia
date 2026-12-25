@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Calculadora de beneficio tributario por innovación (Colombia)</title>
+  <meta name="description" content="Calculadora gratuita y abierta para estimar cuánto se ahorra una empresa en Colombia con el descuento del 30% o el crédito fiscal del 50% por invertir en proyectos de ciencia, tecnología e innovación.">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <p class="migas"><a href="./">← Buscador de convocatorias</a></p>
+      <h1>¿Cuánto te ahorras en impuestos por innovar?</h1>
+      <p>Calcula el beneficio tributario por invertir en proyectos de investigación, desarrollo tecnológico e innovación (I+D+i) calificados en Colombia. Gratis y abierto.</p>
+      <p class="meta">Reglas verificadas el 25 de diciembre de 2026.</p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <form id="calc" class="calc" novalidate>
+      <fieldset>
+        <legend>1. Tu empresa</legend>
+        <label class="campo"><span>¿Cómo declara renta tu empresa?</span>
+          <select id="regimen">
+            <option value="ordinario">Régimen ordinario (impuesto de renta)</option>
+            <option value="simple">Régimen Simple de Tributación (RST)</option>
+            <option value="esal">Entidad sin ánimo de lucro (régimen especial)</option>
+          </select>
+        </label>
+        <label class="campo"><span>Sector</span>
+          <select id="sector">
+            <option value="manufactura">Manufactura</option>
+            <option value="servicios">Servicios</option>
+            <option value="comercio">Comercio</option>
+          </select>
+        </label>
+        <label class="campo"><span>Ingresos por actividades ordinarias del último año (COP)</span>
+          <input id="ingresos" inputmode="numeric" autocomplete="off" placeholder="Ej: 3.500.000.000">
+        </label>
+        <p class="nota" id="tamano-txt"></p>
+      </fieldset>
+
+      <fieldset>
+        <legend>2. Tu proyecto</legend>
+        <label class="campo"><span>Inversión en el proyecto de I+D+i (COP)</span>
+          <input id="inversion" inputmode="numeric" autocomplete="off" placeholder="Ej: 400.000.000">
+        </label>
+        <label class="campo"><span>Impuesto de renta a cargo del año (COP)</span>
+          <input id="impuesto" inputmode="numeric" autocomplete="off" placeholder="Si no lo sabes, déjalo vacío">
+        </label>
+        <label class="campo"><span>…o tu renta líquida gravable (COP), y lo estimamos con la tarifa general del 35%</span>
+          <input id="renta" inputmode="numeric" autocomplete="off" placeholder="Ej: 600.000.000">
+        </label>
+        <details class="avanzado">
+          <summary>Opciones avanzadas</summary>
+          <label class="campo"><span>Otros descuentos de los artículos 255 y 257 que ya usas este año (COP)</span>
+            <input id="otros" inputmode="numeric" autocomplete="off" placeholder="0">
+          </label>
+          <label class="campo"><span>Valor de la UVT para tus ingresos (COP)</span>
+            <input id="uvt" inputmode="numeric" autocomplete="off" value="52.374">
+          </label>
+          <label class="campo"><span>Tamaño de la empresa</span>
+            <select id="tamano-manual">
+              <option value="">Calcularlo con mis ingresos</option>
+              <option value="micro">Microempresa</option>
+              <option value="pequena">Pequeña</option>
+              <option value="mediana">Mediana</option>
+              <option value="grande">Grande</option>
+            </select>
+          </label>
+        </details>
+      </fieldset>
+    </form>
+
+    <section id="resultado" class="resultado" aria-live="polite"></section>
+
+    <section class="ayuda">
+      <h2>Cómo se calcula</h2>
+      <ul class="pasos">
+        <li><strong>Descuento del 30%</strong> (artículo 256 del Estatuto Tributario): restas de tu impuesto de renta el 30% de lo invertido en un proyecto calificado. Lo que tomas cada año no puede pasar del 25% de tu impuesto de renta a cargo, junto con los descuentos de los artículos 255 y 257 (artículo 258). Lo que sobre se puede usar en los 4 años siguientes.</li>
+        <li><strong>Crédito fiscal del 50%</strong> (artículo 256-1), solo para micro, pequeñas y medianas empresas: recibes un crédito por el 50% de la inversión certificada, para compensar impuestos nacionales. Dura 2 años desde que te expiden el certificado. Si pasa de 1.000 UVT, puedes pedir Títulos de Devolución de Impuestos (TIDIS).</li>
+        <li>El descuento y el crédito no se pueden usar juntos para el mismo proyecto: hay que elegir uno al postularse, y no se puede cambiar después.</li>
+        <li>El tamaño de la empresa se calcula con los ingresos del último año y los rangos en UVT del Decreto 957 de 2019. La UVT usada por defecto es la de 2026 ($52.374).</li>
+        <li>La deducción especial del artículo 158-1 ya no existe: la derogó la Ley 2277 de 2022.</li>
+      </ul>
+
+      <h2>Requisitos para acceder</h2>
+      <ul class="pasos">
+        <li>Declarar renta en el régimen ordinario. Las empresas del Régimen Simple y las entidades sin ánimo de lucro no pueden usar estos beneficios.</li>
+        <li>Que el proyecto sea calificado por el Consejo Nacional de Beneficios Tributarios en CTeI (CNBT), en la convocatoria que Minciencias abre cada año.</li>
+        <li>Que el proyecto tenga el aval de un actor reconocido por Minciencias (por ejemplo, un centro de desarrollo tecnológico o una universidad con grupo reconocido).</li>
+        <li>Que haya cupo: el CONFIS fija un monto máximo cada año y se asigna entre los proyectos calificados.</li>
+      </ul>
+
+      <h2>Fuentes oficiales</h2>
+      <ul class="fuentes">
+        <li><a href="https://normograma.dian.gov.co/DIAN/compilacion/docs/ley_2277_2022.htm">Ley 2277 de 2022 (artículo 21: descuento del 30%; artículo 96: deroga el 158-1)</a>, normograma de la DIAN.</li>
+        <li><a href="https://normograma.dian.gov.co/dian/compilacion/docs/oficio_dian_1431_2025.htm">Concepto DIAN 1431 de 2025</a>: el Régimen Simple y las ESAL no acceden.</li>
+        <li><a href="https://normograma.dian.gov.co/dian/compilacion/docs/oficio_dian_12495_2026.htm">Concepto DIAN 12495 de 2026</a>: crédito fiscal del 50% y su incompatibilidad con el descuento.</li>
+        <li><a href="https://minciencias.gov.co/viceministerios/conocimiento/direccion_transferencia/beneficios-tributarios">Minciencias: beneficios tributarios en CTeI</a>.</li>
+        <li><a href="https://minciencias.gov.co/sala_de_prensa/el-gobierno-nacional-lanza-convocatoria-beneficios-tributarios-para-fortalecer-la">Minciencias: convocatoria de beneficios tributarios 2025</a> (quién puede postular).</li>
+        <li><a href="https://normograma.dian.gov.co/dian/compilacion/docs/resolucion_dian_0238_2025.htm">Resolución DIAN 238 de 2025</a>: UVT 2026 de $52.374.</li>
+        <li><a href="https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=94550">Decreto 957 de 2019</a>: tamaño de empresa por ingresos.</li>
+      </ul>
+      <p class="aviso">Verificado el 25 de diciembre de 2026. Las reglas, la UVT y el cupo cambian cada año: revisa las fuentes antes de decidir.</p>
+    </section>
+
+    <section class="ayuda destacado">
+      <h2>¿Quieres postular tu proyecto?</h2>
+      <p>Si tu empresa quiere aprovechar este beneficio y necesita ayuda para preparar la postulación, escribe a: <a href="mailto:harold1517@gmail.com?subject=Beneficio%20tributario%20por%20innovaci%C3%B3n"><strong>harold1517@gmail.com</strong></a></p>
+      <p class="aviso"><strong>Importante:</strong> esta calculadora da una estimación orientativa. No es asesoría tributaria ni garantiza que el proyecto sea calificado o reciba cupo. Confirma tu caso con tu contador o asesor tributario. Proyecto independiente: no pertenece a ninguna entidad pública.</p>
+    </section>
+  </main>
+
+  <footer class="wrap pie">
+    <p>Código abierto con licencia MIT. <a href="https://github.com/harold1517/convocatorias-pymes-colombia">Ver el proyecto y contribuir en GitHub</a>.</p>
+  </footer>
+
+  <script src="assets/calculadora.js"></script>
+</body>
+</html>

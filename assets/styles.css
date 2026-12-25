@@ -34,3 +34,27 @@ body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-s
 .aviso{font-size:.85rem;color:var(--suave)}
 .pie{color:var(--suave);font-size:.85rem;padding-bottom:30px}
 @media (max-width:560px){.tarjeta dl{grid-template-columns:1fr}.tarjeta dt{margin-top:6px}.hero h1{font-size:1.5rem}}
+/* Calculadora */
+.migas{margin:0 0 10px}.migas a,.hero a{color:#fff}
+.enlace-calc{display:inline-block;margin-top:10px;background:#fff;color:var(--azul)!important;padding:8px 14px;border-radius:8px;text-decoration:none;font-weight:600}
+.calc{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px;margin:-18px 0 16px;position:relative}
+.calc fieldset{background:#fff;border:1px solid var(--borde);border-radius:12px;padding:16px;margin:0;display:grid;gap:12px;align-content:start}
+.calc legend{font-weight:700;color:var(--azul);padding:0 6px}
+.calc input{font:inherit;font-size:.95rem;padding:8px 10px;border:1px solid var(--borde);border-radius:8px;background:#fff;color:var(--texto)}
+.calc select{font:inherit;font-size:.95rem;padding:8px 10px;border:1px solid var(--borde);border-radius:8px;background:#fff;color:var(--texto)}
+.nota{font-size:.88rem;color:var(--suave);margin:4px 0}
+.avanzado summary{cursor:pointer;color:var(--azul);font-size:.9rem}
+.avanzado .campo{margin-top:10px}
+.resultado{display:grid;gap:14px;margin:0 0 10px}
+.resultado h2{margin:0 0 6px;font-size:1.1rem}
+.cifra{font-size:2rem;font-weight:700;color:var(--acento);margin:4px 0 0}
+.sub{margin:0 0 8px;color:var(--suave)}
+.tarjeta.alerta{border-color:var(--rojo)}.tarjeta.alerta h2{color:var(--rojo)}
+.tarjeta.conclusion{background:#eef7f3;border-color:#bfe0d2}
+.tarjeta.conclusion p{margin:0}
+.resultado .tarjeta dl{grid-template-columns:190px 1fr}
+.ayuda.destacado{border-color:var(--acento)}
+.pasos,.fuentes{padding-left:20px;margin:0 0 14px}.pasos li,.fuentes li{margin:6px 0}
+.ayuda h2+ul{margin-top:6px}
+.ayuda h2:not(:first-child){margin-top:18px}
+@media (max-width:560px){.resultado .tarjeta dl{grid-template-columns:1fr}.cifra{font-size:1.6rem}}

@@ -6,12 +6,15 @@ Buscador abierto y gratuito de convocatorias, beneficios y programas públicos p
 
 Cada convocatoria tiene su enlace a la página oficial de la entidad y la fecha en que se verificó. El estado (abierta, por cerrar, próxima o cerrada) se calcula solo con la fecha de hoy.
 
+**Calculadora de beneficio tributario por innovación:** https://harold1517.github.io/convocatorias-pymes-colombia/calculadora.html
+
 ## Qué encuentras
 
 - Asistencia técnica gratuita (por ejemplo, sistemas de gestión ISO).
 - Servicios gratuitos para vender o mejorar la logística.
 - Financiación de proyectos y beneficios tributarios por innovación.
 - Filtros por estado, tipo, entidad, sector y región, y búsqueda por palabra.
+- Una calculadora que estima el ahorro con el descuento del 30% (artículo 256 del Estatuto Tributario) o el crédito fiscal del 50% para mipymes (artículo 256-1) por invertir en proyectos de I+D+i. Es una estimación orientativa, no asesoría tributaria.
 
 ## ¿Necesitas ayuda para postularte?
 
@@ -20,6 +23,7 @@ Si tu empresa quiere postularse y necesita apoyo para preparar la documentación
 ## Cómo funciona
 
 - `index.html` y `assets/`: página estática, sin servidor ni base de datos. Se publica con GitHub Pages.
+- `calculadora.html` y `assets/calculadora.js`: la calculadora de beneficio tributario. Las reglas (porcentajes, topes y rangos de tamaño) están al inicio de `assets/calculadora.js` con su fuente.
 - `data/convocatorias.json`: la lista de convocatorias. Es el único archivo que hay que editar para agregar o corregir una.
 - `scripts/actualizar_estados.py` y `.github/workflows/revision-semanal.yml`: cada lunes una tarea automática valida los datos, marca como cerradas las vencidas y avisa si algún enlace oficial no responde. No copia contenido de los sitios de las entidades.
 
